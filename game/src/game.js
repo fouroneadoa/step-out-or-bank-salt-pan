@@ -44,6 +44,9 @@ function world(shotIdx){const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0
  x.strokeStyle='#6b4630';x.lineWidth=10;x.beginPath();x.moveTo(255,660);x.lineTo(330,300);x.stroke();
  poly([[330,300],[585,352],[470,500],[300,455]],TEAL,INK);poly([[330,300],[585,352],[520,405],[360,378]],'#15917f');
  T('MIRA’S SHADE SAIL',352,398,18,CREAM,800);
+ for(let i=0;i<6;i++){x.beginPath();x.arc(338+i*30,430,12,0,7);x.fillStyle=i<4?'#ffd166':'rgba(255,246,227,.35)';x.fill();x.strokeStyle=INK;x.stroke();T(i<4?'✓':'·',338+i*30,436,16,INK,800,'center')}
+ T('STAMPS 4/6',512,436,16,'#ffd166',800,'center');
+ poly([[488,600],[520,565],[552,600],[545,640],[495,640]],MUST,INK);T('84',520,618,22,INK,800,'center');T('PURSE',520,556,16,CORAL,800,'center');
  person(430,655,2.15,CORAL,MUST,'Mira · 18 HP',18);
  golem(762,655,1.18);rr(666,372,192,34,8,'#3b1f1a');T('WARDEN OSS · 21 HP',762,395,17,CREAM,800,'center');
  // small named units on grid
